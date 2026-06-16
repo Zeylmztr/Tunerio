@@ -24,9 +24,9 @@ Profesyonel gitar akort ve metronom aracı. Flutter ile geliştirilmiş, Android
 
 ## Ekran görüntüleri
 
-| Ana sayfa (EN) | Akort | Metronom |
-|---|---|---|
-| ![Home EN](assets/homescreens/tunerio_homescreen_english.jpeg) | ![Tuner](assets/homescreens/tunerio_tunescreen.jpeg) | ![Metronome](assets/homescreens/tunerio_metronomes.jpeg) |
+| Ana sayfa (EN) | Ana sayfa (TR) | Akort | Metronom |
+|---|---|---|---|
+| ![Home EN](assets/homescreens/tunerio_homescreen_english.jpeg) | ![Home TR](assets/homescreens/tunerio_homescreen_turkish.jpeg) | ![Tuner](assets/homescreens/tunerio_tunescreen.jpeg) | ![Metronome](assets/homescreens/tunerio_metronomes.jpeg) |
 
 ## Gereksinimler
 
